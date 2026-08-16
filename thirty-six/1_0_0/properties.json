@@ -1,0 +1,27 @@
+{
+  "version": "1.0.0",
+  "releaseDate": "2026-08-15",
+  "downloads": [
+    {
+      "name": "macOS",
+      "link": "https://content.castle11labs.com/downloads/releases/thirty-six/Thirty-Six_v1.0.0.pkg",
+      "minVersion": "10.13",
+      "formats": [
+        "VST3",
+        "AU",
+        "AAX"
+      ],
+      "extraInfo": "Universal (Apple Silicon + Intel)"
+    },
+    {
+      "name": "Windows",
+      "link": "https://content.castle11labs.com/downloads/releases/thirty-six/Install_Thirty-Six_v1.0.0.exe",
+      "minVersion": "10",
+      "formats": [
+        "VST3",
+        "AAX"
+      ],
+      "extraInfo": "Intel/AMD x64 only (no arm64)"
+    }
+  ]
+}
