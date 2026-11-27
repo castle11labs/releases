@@ -18,7 +18,8 @@
       "link": "https://get.castle11labs.com/downloads/releases/squawker/Install_Squawker_v1.0.0.exe",
       "minVersion": "10",
       "formats": [
-        "VST3"
+        "VST3",
+        "AAX"
       ],
       "extraInfo": "Intel/AMD x64 only (no arm64)"
     }
