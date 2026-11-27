@@ -1,0 +1,26 @@
+{
+  "version": "1.0.0",
+  "releaseDate": "2026-11-27",
+  "downloads": [
+    {
+      "name": "macOS",
+      "link": "https://get.castle11labs.com/downloads/releases/squawker/Squawker_v1.0.0.pkg",
+      "minVersion": "10.13",
+      "formats": [
+        "VST3",
+        "AU",
+        "AAX"
+      ],
+      "extraInfo": "Universal (Apple Silicon + Intel)"
+    },
+    {
+      "name": "Windows",
+      "link": "https://get.castle11labs.com/downloads/releases/squawker/Install_Squawker_v1.0.0.exe",
+      "minVersion": "10",
+      "formats": [
+        "VST3"
+      ],
+      "extraInfo": "Intel/AMD x64 only (no arm64)"
+    }
+  ]
+}
